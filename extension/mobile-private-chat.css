@@ -1,0 +1,116 @@
+html[data-bili-private-chat] {
+  background: #151b1f !important;
+  color-scheme: dark;
+}
+html[data-bili-private-chat] :is(.message-aside,.whisper>.message-header,#bili-mobile-web-nav,#bili-language-host,#bili-ja-zh-toggle,#bili-translation-settings) {
+  display: none !important;
+}
+html[data-bili-private-chat] .whisper {
+  position: fixed !important;
+  inset: var(--bili-chat-top,0px) 0 auto !important;
+  z-index: 2147483000;
+  height: var(--bili-chat-height,100dvh) !important;
+  display: flex !important;
+  flex-direction: column;
+  background: #151b1f !important;
+  overflow: hidden;
+}
+html[data-bili-private-chat] .whisper :is(.message-content,.message-content__wrapper,.message-content__inner,.im-container,[class^="_IM_"],[class^="_Main_"],[class^="_ChatWindow_"]) {
+  height: 100% !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box;
+  background: #151b1f !important;
+}
+html[data-bili-private-chat] .whisper [class^="_Sidebar_"] { display: none !important; }
+html[data-bili-private-chat] .whisper [class^="_Main_"] { display: block !important; }
+html[data-bili-private-chat] [class^="_ChatWindow_"] { display: flex !important; flex-direction: column; }
+html[data-bili-private-chat] [class^="_ChatHeader_"] {
+  position: relative;
+  display: grid !important;
+  grid-template-columns: 44px minmax(0,1fr) 44px;
+  align-items: center;
+  flex: none;
+  min-height: 52px;
+  padding: 0 6px !important;
+  color: #e4edf0;
+  background: #1c252b !important;
+  border-bottom: 1px solid #304049 !important;
+}
+html[data-bili-private-chat] [class^="_ContactName_"] {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+  color: #e4edf0 !important;
+  font-size: 16px !important;
+  font-weight: 650;
+}
+html[data-bili-private-chat] [class^="_ContactSettings_"] { position: static !important; transform: none !important; justify-self: center; }
+html[data-bili-private-chat] [class^="_ChatContent_"] { flex: 1 1 0 !important; min-height: 0 !important; background: transparent !important; }
+html[data-bili-private-chat] .im-scroll { overscroll-behavior-y: contain; }
+html[data-bili-private-chat] [class^="_MessageList_"] { padding-inline: 8px !important; }
+html[data-bili-private-chat] [class^="_Msg__Time_"] { color: #91a4ae !important; font-size: 12px !important; }
+html[data-bili-private-chat] [class^="_MsgText_"]:not([class*="_MsgTextIsMe_"]) { background: #28363e !important; color: #ecf3f5 !important; }
+html[data-bili-private-chat] [class*="_MsgTextIsMe_"] { background: #244857 !important; color: #ecf3f5 !important; }
+html[data-bili-private-chat] [class^="_MsgShare_"] { width: min(66vw,320px) !important; max-width: 100%; }
+html[data-bili-private-chat] [class^="_ChatFooter_"] {
+  flex: none;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  box-sizing: border-box;
+  padding: 6px 8px max(6px,env(safe-area-inset-bottom)) !important;
+  background: #1c252b !important;
+}
+html[data-bili-private-chat] [class^="_MessageSendBox_"] {
+  display: grid !important;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: end;
+  gap: 4px;
+  width: 100% !important;
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+html[data-bili-private-chat] [class^="_MessageSendBox__Toolbar_"] { display: flex !important; gap: 0; margin: 0 !important; }
+html[data-bili-private-chat] [class^="_MessageSendBox__ToolBtn_"] { margin: 0 !important; min-width: 30px; min-height: 40px; }
+html[data-bili-private-chat] [class^="_MessageSendBox__Send_"] { margin: 0 !important; align-self: end; }
+html[data-bili-private-chat] [class^="_MessageSendBox__Indicator_"] { display: none !important; }
+html[data-bili-private-chat] .msb-textarea {
+  display: block !important;
+  min-width: 0 !important;
+  min-height: 40px !important;
+  height: auto !important;
+  max-height: 96px !important;
+  overflow: auto !important;
+  box-sizing: border-box;
+  padding: 9px 12px !important;
+  border-radius: 15px;
+  background: #2b3941 !important;
+  color: #e4edf0 !important;
+  font-size: 16px !important;
+}
+html[data-bili-private-chat] .msb-textarea .brt-root { width: 100%; min-width: 0; }
+html[data-bili-private-chat] .msb-textarea .brt-editor { min-height: 22px; font-size: inherit; }
+html[data-bili-private-chat] .msb-textarea .brt-placeholder {
+  height: auto !important;
+  pointer-events: none;
+  font-size: inherit;
+}
+html[data-bili-private-chat] .bili-chat-back {
+  min-height: 42px;
+  color: #a8dae4;
+  background: none;
+  border: 0;
+  font: 650 22px system-ui;
+  touch-action: manipulation;
+}

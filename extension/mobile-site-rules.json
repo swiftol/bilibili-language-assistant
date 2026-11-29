@@ -1,0 +1,22 @@
+[
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {"type": "block"},
+    "condition": {
+      "urlFilter": "||hdslb.com/bfs/garb/item/33e2e72d9a0c855f036b4cb55448f44af67a0635.png",
+      "initiatorDomains": ["www.bilibili.com"],
+      "resourceTypes": ["image"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {"type": "block"},
+    "condition": {
+      "urlFilter": "||message.bilibili.com/pages/nav/header_sync^",
+      "initiatorDomains": ["www.bilibili.com"],
+      "resourceTypes": ["sub_frame"]
+    }
+  }
+]

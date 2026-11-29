@@ -1,0 +1,19 @@
+/* Shared surface and typography for the web client and the retained native player. */
+html.bili-mobile-web {
+ color-scheme:dark;
+ --bg1:#151b1f!important;--bg2:#20292f!important;--bg3:#28343b!important;
+ --text1:#e4edf0!important;--text2:#95a5ae!important;--text3:#82939d!important;
+ --line_regular:#ffffff12!important;--line_light:#ffffff0d!important;
+ --graph_bg_regular:#20292f!important;--graph_bg_thin:#151b1f!important;
+ --brand_blue:#99d7e6!important;
+ background:#151b1f!important;color:#e4edf0!important;
+}
+html.bili-mobile-web body,html.bili-mobile-web #app{background:#151b1f!important;color:#e4edf0!important}
+html.bili-mobile-web .video-container-v1,html.bili-mobile-web .video-info-container,
+html.bili-mobile-web .up-panel-container,html.bili-mobile-web .video-toolbar-container,
+html.bili-mobile-web .video-desc-container,html.bili-mobile-web .video-tag-container,
+html.bili-mobile-web .right-container,html.bili-mobile-web .right-container-inner,
+html.bili-mobile-web .bpx-player-sending-bar {background:#151b1f!important;color:#e4edf0!important}
+html.bili-mobile-web .video-toolbar-container{border-color:#ffffff12!important}
+html.bili-mobile-web .video-title,html.bili-mobile-web .bili-video-card__info--tit{color:#e4edf0!important}
+html.bili-mobile-web .message-bgc,html.bili-mobile-web .message-bg{background:#151b1f!important}

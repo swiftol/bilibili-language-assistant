@@ -1,0 +1,8 @@
+body{width:750px;max-width:100vw;min-height:350px;max-height:580px;overflow:auto;box-sizing:border-box;margin:0;padding:16px;background:#142638;color:#ecf4ff;font:13px system-ui}header{display:flex;justify-content:space-between;align-items:center;gap:12px}h1{font-size:17px;margin:0}#account{font-size:12px;line-height:1.6;color:#a9ccd0}#page-settings{background:#71e3c3;color:#10222a;border:0;border-radius:6px;padding:7px;cursor:pointer}
+.integrations{margin:12px 0;padding:10px;border:1px solid #436376;border-radius:8px}.integrations h2,body>h2{font-size:14px;margin:0 0 8px}.integrations label{display:inline-flex;align-items:center;min-height:34px;gap:5px}.integrations button{border:1px solid #547584;border-radius:5px;background:#253f4d;color:#e7f7ff;padding:5px 10px}.integrations p{margin:4px 0 0;color:#bdd3dd}
+.page-scale{margin:12px 0;padding:10px;border:1px solid #436376;border-radius:8px}
+.page-scale select{margin-left:8px;min-height:42px;padding:4px 8px;border:1px solid #547584;border-radius:5px;background:#253f4d;color:inherit;font:inherit}
+#bili-page-scale-controls:not([hidden]){display:flex;align-items:center;gap:8px;margin-top:5px}
+#bili-page-scale-percent{flex:1;min-width:0;min-height:40px}
+#bili-page-scale-status{margin:4px 0 0;color:#a9ccd0}
+#bili-page-scale-status:empty{display:none}

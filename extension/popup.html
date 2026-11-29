@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B站语言助手设置</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>语言助手设置</h1>
+    <button type="button" id="page-settings">打开网页外部面板</button>
+  </header>
+  <section class="page-scale">
+    <label for="bili-page-scale-mode">页面缩放</label>
+    <select id="bili-page-scale-mode" disabled>
+      <option value="auto">自动适配手机</option>
+      <option value="manual">手动调节</option>
+    </select>
+    <div id="bili-page-scale-controls" hidden>
+      <label for="bili-page-scale-percent">页面大小</label>
+      <input id="bili-page-scale-percent" type="range" min="75" max="150" step="5" value="100">
+      <output id="bili-page-scale-value" for="bili-page-scale-percent">100%</output>
+    </div>
+    <p id="bili-page-scale-status" role="status"></p>
+  </section>
+  <p id="account" role="status">正在读取当前账号…</p>
+  <section class="integrations">
+    <h2>集成功能</h2>
+    <label><input id="switch-blocker" type="checkbox"> 视频屏蔽</label>
+    <button id="integrated-blocker" type="button">设置</button><br>
+    <label><input id="switch-comments" type="checkbox"> 评论属地</label>
+    <p id="integration-status" role="status"></p>
+  </section>
+  <h2>收藏轮盘设置</h2>
+  <main id="settings"></main>
+  <script src="page-scale-config.js"></script>
+  <script src="page-scale-settings.js"></script>
+  <script src="wheel-config.js"></script>
+  <script src="wheel-settings.js"></script>
+  <script src="popup.js"></script>
+  <script src="integrations/integration-popup.js"></script>
+</body>
+</html>

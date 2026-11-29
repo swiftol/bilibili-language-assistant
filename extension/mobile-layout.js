@@ -1,0 +1,5 @@
+(()=>{
+ if(window.top!==window||document.getElementById('bili-mobile-web-nav'))return;
+ const onDynamic=location.hostname==='t.bilibili.com';document.documentElement.classList.add('bili-mobile-web');if(onDynamic)document.documentElement.classList.add('bili-mobile-dynamic');
+ const nav=document.createElement('nav');nav.id='bili-mobile-web-nav';nav.setAttribute('aria-label','底部导航');for(const [icon,label,href,current] of [['⌂','首页','https://www.bilibili.com/',location.hostname==='www.bilibili.com'&&/^\/(?:[a-z]{2}(?:-[a-z]+)?\/?)?$/i.test(location.pathname)],['◉','动态','https://t.bilibili.com/',onDynamic],['◷','历史','https://www.bilibili.com/history',/^\/(?:[a-z]{2}(?:-[a-z]+)?\/)?(?:account\/)?history(?:\/|$)/i.test(location.pathname)],['✉','消息','https://message.bilibili.com/',location.hostname==='message.bilibili.com']]){const a=document.createElement('a'),i=document.createElement('span');a.href=href;a.textContent=label;i.textContent=icon;a.prepend(i);if(current)a.setAttribute('aria-current','page');nav.append(a);}document.documentElement.append(nav);
+})();
