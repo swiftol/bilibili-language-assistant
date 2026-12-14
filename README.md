@@ -1,5 +1,9 @@
 # B站语言助手
 
+> **[安卓手机版下载 · 0.8.161 ZIP](https://github.com/swiftol/bilibili-language-assistant/releases/download/mobile-v0.8.161/bilibili-language-assistant-mobile-v0.8.161.zip)** ｜ [Quetta 安装说明](https://github.com/swiftol/bilibili-language-assistant/blob/mobile-v0.8.161/README.md) ｜ [手机发布页](https://github.com/swiftol/bilibili-language-assistant/releases/tag/mobile-v0.8.161)
+>
+> 手机用 Quetta 直接导入 ZIP，**不要解压**。下方的 Edge / Chrome 安装步骤仅适用于电脑版。
+
 一个浏览器扩展，整合 **左右耳双语声音、自由字幕、日中英网页对照与日语假名**。
 
 适用于桌面版 Edge / Chrome（Manifest V3）。这是社区实验性项目，与哔哩哔哩无隶属关系，未上架扩展商店。
