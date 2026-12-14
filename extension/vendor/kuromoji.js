@@ -8098,7 +8098,7 @@ var zlib = require("zlibjs/bin/gunzip.min.js");
 var DictionaryLoader = require("./DictionaryLoader");
 
 /**
- * BrowserDictionaryLoader inherits DictionaryLoader, using jQuery XHR for download
+ * BrowserDictionaryLoader reads packaged dictionaries in browsers and extension workers.
  * @param {string} dic_path Dictionary path
  * @constructor
  */
@@ -8114,24 +8114,24 @@ BrowserDictionaryLoader.prototype = Object.create(DictionaryLoader.prototype);
  * @param {BrowserDictionaryLoader~onLoad} callback Callback function
  */
 BrowserDictionaryLoader.prototype.loadArrayBuffer = function (url, callback) {
-    var xhr = new XMLHttpRequest();
-    xhr.open("GET", url, true);
-    xhr.responseType = "arraybuffer";
-    xhr.onload = function () {
-        if (this.status > 0 && this.status !== 200) {
-            callback(xhr.statusText, null);
-            return;
+    fetch(url, { signal: AbortSignal.timeout(10000) }).then(async function (response) {
+        if (!response.ok) throw new Error("Dictionary file request failed: " + response.status);
+        var arraybuffer = await response.arrayBuffer();
+        if (typeof DecompressionStream === "function") {
+            try {
+                var stream = new Blob([arraybuffer]).stream().pipeThrough(new DecompressionStream("gzip"));
+                return await new Response(stream).arrayBuffer();
+            } catch (error) {
+                // Use the bundled decoder if this runtime cannot decompress the local file natively.
+            }
         }
-        var arraybuffer = this.response;
-
         var gz = new zlib.Zlib.Gunzip(new Uint8Array(arraybuffer));
-        var typed_array = gz.decompress();
-        callback(null, typed_array.buffer);
-    };
-    xhr.onerror = function (err) {
-        callback(err, null);
-    };
-    xhr.send();
+        return gz.decompress().buffer;
+    }).then(function (buffer) {
+        callback(null, buffer);
+    }, function (error) {
+        callback(error, null);
+    });
 };
 
 /**

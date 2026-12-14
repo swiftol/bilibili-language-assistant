@@ -1,5 +1,5 @@
 /* Styles loaded before the mobile pages are rendered. */
-html.bili-mobile-web,html.bili-mobile-web body{min-width:0!important;width:100%!important;max-width:100%!important;overflow-x:hidden!important}html.bili-mobile-web body{padding-bottom:calc(62px + env(safe-area-inset-bottom))!important}html.bili-mobile-web .bili-header,html.bili-mobile-web .bili-header__bar,html.bili-mobile-web .bili-header-m,html.bili-mobile-web #biliMainHeader{display:none!important}html.bili-mobile-dynamic #app,html.bili-mobile-dynamic .bili-dyn-home--member,html.bili-mobile-dynamic .bili-dyn-home--member>main{min-width:0!important;width:100%!important;max-width:100%!important;margin:0!important;padding:0!important}html.bili-mobile-dynamic .bili-dyn-home--member{display:block!important}html.bili-mobile-dynamic .bili-dyn-home--member aside.left,html.bili-mobile-dynamic .bili-dyn-home--member aside.right,html.bili-mobile-dynamic .bili-dyn-sidebar,html.bili-mobile-dynamic .bili-dyn-search-trendings,html.bili-mobile-dynamic .bili-dyn-publishing,html.bili-mobile-dynamic .bili-dyn-live-users{display:none!important}html.bili-mobile-dynamic .bili-dyn-list,html.bili-mobile-dynamic .bili-dyn-list__items,html.bili-mobile-dynamic .bili-dyn-item,html.bili-mobile-dynamic .bili-dyn-content{max-width:100%!important;min-width:0!important;box-sizing:border-box!important}html.bili-mobile-dynamic .bili-dyn-item img{max-width:100%!important}html.bili-mobile-web #bili-language-external{bottom:calc(68px + env(safe-area-inset-bottom))!important}html.bili-mobile-web:has(.bpx-player-container[data-screen=web]) #bili-mobile-web-nav,html.bili-mobile-web:has(.bpx-player-container[data-screen=full]) #bili-mobile-web-nav{display:none!important}#bili-mobile-web-nav{position:fixed;z-index:2147483645;bottom:0;left:0;right:0;display:flex;justify-content:space-around;align-items:center;height:calc(56px + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);box-sizing:border-box;background:#17202bf5;border-top:1px solid #526271;color:#d9e8f4}#bili-mobile-web-nav a{display:flex;min-width:56px;min-height:48px;align-items:center;justify-content:center;flex-direction:column;gap:2px;text-decoration:none;color:inherit;font:12px system-ui}#bili-mobile-web-nav a span{font-size:21px;line-height:23px}#bili-mobile-web-nav a[aria-current=page]{color:#64d9c1}
+html.bili-mobile-web,html.bili-mobile-web body{min-width:0!important;width:100%!important;max-width:100%!important;overflow-x:hidden!important}html.bili-mobile-web body{padding-bottom:calc(62px + env(safe-area-inset-bottom))!important}html.bili-mobile-web .bili-header,html.bili-mobile-web .bili-header__bar,html.bili-mobile-web .bili-header-m,html.bili-mobile-web #biliMainHeader{display:none!important}html.bili-mobile-dynamic #app,html.bili-mobile-dynamic .bili-dyn-home--member,html.bili-mobile-dynamic .bili-dyn-home--member>main{min-width:0!important;width:100%!important;max-width:100%!important;margin:0!important;padding:0!important}html.bili-mobile-dynamic .bili-dyn-home--member{display:block!important}html.bili-mobile-dynamic .bili-dyn-home--member aside.left,html.bili-mobile-dynamic .bili-dyn-home--member aside.right,html.bili-mobile-dynamic .bili-dyn-sidebar,html.bili-mobile-dynamic .bili-dyn-search-trendings,html.bili-mobile-dynamic .bili-dyn-publishing,html.bili-mobile-dynamic .bili-dyn-live-users{display:none!important}html.bili-mobile-dynamic .bili-dyn-list,html.bili-mobile-dynamic .bili-dyn-list__items,html.bili-mobile-dynamic .bili-dyn-item,html.bili-mobile-dynamic .bili-dyn-content{max-width:100%!important;min-width:0!important;box-sizing:border-box!important}html.bili-mobile-dynamic .bili-dyn-item img{max-width:100%!important}html.bili-mobile-web:has(.bpx-player-container[data-screen=web]) #bili-mobile-web-nav,html.bili-mobile-web:has(.bpx-player-container[data-screen=full]) #bili-mobile-web-nav{display:none!important}#bili-mobile-web-nav{position:fixed;z-index:2147483645;bottom:0;left:0;right:0;display:flex;justify-content:space-around;align-items:center;height:calc(56px + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);box-sizing:border-box;background:#17202bf5;border-top:1px solid #526271;color:#d9e8f4}#bili-mobile-web-nav a{display:flex;min-width:56px;min-height:48px;align-items:center;justify-content:center;flex-direction:column;gap:2px;text-decoration:none;color:inherit;font:12px system-ui}#bili-mobile-web-nav a span{font-size:21px;line-height:23px}#bili-mobile-web-nav a[aria-current=page]{color:#64d9c1}
 
 /* End the vertical gesture at the viewport edge instead of refreshing the browser. */
 html.bili-mobile-web{overscroll-behavior-y:none!important}
@@ -18,7 +18,6 @@ html.bili-mobile-dynamic .bili-dyn-card-video__cover>.b-img,html.bili-mobile-dyn
 html.bili-mobile-dynamic .bili-dyn-card-video__cover img{width:100%!important;height:100%!important;object-fit:contain!important;background:#151b1f}
 html.bili-mobile-dynamic .bili-dyn-card-video__body{flex:1 1 0!important;min-height:0!important}
 html.bili-mobile-web .video-container-v1 .right-container #danmukuBox,html.bili-mobile-web .video-container-v1 .right-container #danmakuBox,html.bili-mobile-web .video-container-v1 .right-container .danmaku-box,html.bili-mobile-web .video-container-v1 .right-container .danmaku-list-container{display:none!important}
-html.bili-mobile-web [class*="mini-player"],html.bili-mobile-web .bpx-player-container.bpx-state-mini{max-width:min(42vw,180px)!important;max-height:102px!important}
 html.bili-mobile-web .history-record,html.bili-mobile-web .history-record .main-head,html.bili-mobile-web .history-record .main-breadcrumbs,html.bili-mobile-web .history-record .main-content,html.bili-mobile-web .history-record .history-list,html.bili-mobile-web .history-record .history-timeline,html.bili-mobile-web .history-record .history-timeline-item,html.bili-mobile-web .history-record .history-section{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}
 html.bili-mobile-web .history-record{padding:10px 0 0!important}
 html.bili-mobile-web .history-record .main-head{padding:0 12px!important;flex-wrap:wrap!important;gap:8px!important;height:auto!important}
@@ -38,39 +37,81 @@ html.bili-mobile-web .history-record .fixed-side-menu{min-width:0!important;widt
 @media (max-width:699px), (orientation:portrait){
 html.bili-mobile-web .video-container-v1{touch-action:pan-y}
 html.bili-mobile-web .video-container-v1 :is(#commentapp,bili-comments){touch-action:pan-y}
+/* Overflow wrappers are local touch boundaries even without a scrollbar. */
+html.bili-mobile-web .video-container-v1 :is(.up-panel-container,.video-info-container,.rcmd-tab) :is(.up-info--right,.up-detail,.up-detail-top,.up-name,.video-title,.video-info-meta,.video-page-card-small,.info,.title,.upname){touch-action:pan-y}
+html.bili-mobile-web .video-container-v1[data-bili-comments-preload] #commentapp{display:block!important;position:fixed!important;max-height:none!important;min-height:240px!important;height:auto!important;visibility:visible!important;opacity:1!important;overflow:visible!important;z-index:24!important;pointer-events:none!important}
+html.bili-mobile-web .video-container-v1[data-bili-comments-preload] :is(.up-panel-container,.video-info-container,.rcmd-tab,.video-toolbar-container,#commentapp){transition:none!important}
+/* The follow button clips its label, so it needs its own touch-action. */
+html.bili-mobile-web .video-container-v1 .up-panel-container .follow-btn{touch-action:pan-y!important}
 html.bili-mobile-web[data-bili-video-view]:not([data-mobile-app-active],[data-bili-mobile-me]){overscroll-behavior-x:none}
 html.bili-mobile-web .left-container>.player-wrap{order:-2!important}
-/* Keep the original comment component laid out from the first paint so its
-   visibility-based initialization can run while the user is in the intro. */
-html.bili-mobile-web .video-container-v1:not([data-mobile-panel=comments]) #commentapp{display:block!important;position:fixed!important;inset:0 auto auto 0!important;width:100%!important;min-height:240px!important;height:auto!important;max-height:min(320px,55dvh)!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important;z-index:-1!important}
-html.bili-mobile-web .video-container-v1[data-mobile-panel=comments] .left-container>*:not(.player-wrap,#bili-mobile-shortcuts,#bili-mobile-video-tabs,#commentapp),html.bili-mobile-web .video-container-v1[data-mobile-panel=comments]>.right-container{display:none!important}
-html.bili-mobile-web .video-container-v1[data-mobile-panel=comments] #commentapp{display:block!important;position:static!important;visibility:visible!important;height:auto!important;min-height:240px!important;max-height:none!important;overflow:visible!important}
+/* Keep the native component mounted in the intro. Skip the hidden subtree's
+   layout, and allow layout again as soon as a swipe captures both panels. */
+html.bili-mobile-web .video-container-v1:not([data-mobile-panel=comments],[data-bili-comments-preload],[data-bili-live-lanes]) #commentapp{display:block!important;position:fixed!important;inset:0 auto auto 0!important;width:100%!important;min-height:240px!important;height:auto!important;max-height:min(320px,55dvh)!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important;z-index:-1!important}
+html.bili-mobile-web .video-container-v1:not([data-mobile-panel=comments],[data-bili-comments-preload],[data-bili-live-lanes]) #commentapp{content-visibility:hidden}
+html.bili-mobile-web .video-container-v1[data-mobile-panel=comments]:not([data-bili-comments-preload],[data-bili-live-lanes]) .left-container>*:not(.bili-mobile-video-header,.player-wrap,#bili-mobile-shortcuts,#bili-mobile-video-tabs,#commentapp),html.bili-mobile-web .video-container-v1[data-mobile-panel=comments]:not([data-bili-comments-preload],[data-bili-live-lanes])>.right-container{display:none!important}
+html.bili-mobile-web .video-container-v1[data-mobile-panel=comments]:not([data-bili-comments-preload],[data-bili-live-lanes]) #commentapp{display:block!important;position:static!important;visibility:visible!important;height:auto!important;min-height:240px!important;max-height:none!important;overflow:visible!important}
+/* The sticky player stays in normal flow. Only the reply lane is positioned;
+   its top is the unscrolled header size, not a stale viewport coordinate. */
+html.bili-mobile-web .video-container-v1[data-bili-live-lanes]{
+ position:relative!important;overflow:clip!important;overflow-anchor:none;
+ min-height:max(100dvh,var(--bili-panel-scroll-room,0px))!important
+}
+html.bili-mobile-web .video-container-v1[data-bili-live-lanes] #commentapp{
+ display:block!important;position:absolute!important;left:100%!important;
+ width:100%!important;height:auto!important;min-height:240px!important;max-height:none!important;
+ visibility:visible!important;overflow:visible!important;z-index:24!important;
+ opacity:1!important;transition:none!important
+}
+html.bili-mobile-web .video-container-v1[data-bili-live-lanes] :where(
+ .left-container>*,.right-container-inner>*,.right-container>:not(.right-container-inner),
+ .video-container-v1>:not(.left-container,.right-container)
+):where(:not(.bili-mobile-video-header,.player-wrap,#bili-mobile-video-tabs,#bili-mobile-shortcuts,script,style)){
+ flex-shrink:0!important;transition:none!important;transform:translate3d(0,0,0)
+}
+html.bili-mobile-web .video-container-v1[data-bili-live-lanes] .bili-mobile-video-header{flex-shrink:0!important}
+html.bili-mobile-web .video-container-v1[data-bili-live-lanes] [data-bili-offside]{
+ transform:translate3d(-100vw,0,0)
+}
 }
 #bili-mobile-video-tabs{display:none}
+.bili-mobile-video-header{display:contents}
 @media (max-width:699px), (orientation:portrait){
+  /* Same height from the first layout, including the pre-hydration placeholder. */
+  html.bili-mobile-web{--bili-tab-edge:10px}
   html.bili-mobile-web .video-container-v1:has(.player-wrap):not(:has(#bili-mobile-video-tabs))::after{
-    content:"";display:block;order:-1;flex:0 0 39px;
-    background:var(--graph_bg_regular,#192126)
+    content:"";display:block;order:-1;flex:0 0 var(--bili-tab-edge);background:#151b1f
+  }
+  html.bili-mobile-web body>#bili-mobile-video-tabs[data-early-tabs]{
+    position:absolute!important;position-anchor:--bili-playback-shortcuts;
+    inset:anchor(bottom) auto auto anchor(left)!important;width:anchor-size(width)!important;
+    position-visibility:anchors-visible;z-index:24
   }
   html.bili-mobile-web #bili-mobile-video-tabs{
-    display:flex;align-items:stretch;gap:12px;order:-1!important;box-sizing:border-box;
-    position:sticky;inset-block-start:var(--bili-video-tab-top,0px);z-index:27;
-    height:39px;flex:none;background:var(--graph_bg_regular,#192126);
-    border-bottom:1px solid var(--line_regular,#8293a42a);padding-inline:10px;
-    touch-action:pan-y
+    display:flex;justify-content:center;align-items:stretch;order:-1!important;box-sizing:border-box;
+    position:sticky;inset-block-start:0;z-index:27;height:var(--bili-tab-edge);flex:none;
+    background:#151b1f;touch-action:pan-y
   }
   html:is([data-mobile-app-active],[data-bili-mobile-me],[data-bili-fast-full],:has(:fullscreen)) #bili-mobile-video-tabs{
     visibility:hidden;pointer-events:none
   }
-  #bili-mobile-video-tabs button{
-    min-width:68px;border:0;padding:0 12px;background:transparent;
-    color:var(--text2,#91a4ae);font:500 14px system-ui;cursor:pointer;touch-action:pan-y
+  #bili-mobile-video-tabs .bili-mobile-video-tablist{position:relative;display:flex;gap:0}
+  #bili-mobile-video-tabs [role=tab]{
+    position:relative;display:block;box-sizing:border-box;flex:0 0 50px;width:50px;height:100%;
+    margin:0;padding:0;border:none;background:transparent;cursor:pointer;touch-action:pan-y;min-height:0
   }
-  #bili-mobile-video-tabs button[aria-selected=true]{color:var(--brand_blue,#7bcadd);font-weight:650}
+  #bili-mobile-video-tabs [role=tab]::before,#bili-mobile-video-tabs .tab-indicator{
+    position:absolute;top:2px;width:28px;height:3px;border-radius:3px;pointer-events:none
+  }
+  #bili-mobile-video-tabs [role=tab]::before{content:"";left:11px;background:#53626b}
+  /* Extend into the whitespace, not the button row. Keep the active marker linked to panel motion. */
+  #bili-mobile-video-tabs [role=tab]::after{content:"";position:absolute;inset:-2px 0 -5px}
+  #bili-mobile-video-tabs [role=tab]:focus-visible{outline:1px solid #81d6eb;border-radius:5px}
   #bili-mobile-video-tabs .tab-indicator{
-    position:absolute;inset:auto auto 0 0;height:3px;border-radius:4px 4px 0 0;
-    background:var(--brand_blue,#7bcadd);pointer-events:none
+    left:0;background:var(--brand_blue,#82d6eb);box-shadow:0 0 5px #60cef34d
   }
+  #bili-mobile-video-tabs[data-early-tabs] .tab-indicator{left:11px}
+  #bili-mobile-video-tabs[data-early-tabs]:has([role=tab]:last-of-type[aria-selected=true]) .tab-indicator{left:61px}
 }
 @media (max-width:699px), (orientation:portrait){
 html.bili-mobile-message:not([data-bili-private-chat]) #app,html.bili-mobile-message:not([data-bili-private-chat]) .message-bgc,html.bili-mobile-message:not([data-bili-private-chat]) .message-bg,html.bili-mobile-message:not([data-bili-private-chat]) .message-layout,html.bili-mobile-message:not([data-bili-private-chat]) .message-main,html.bili-mobile-message:not([data-bili-private-chat]) .whisper,html.bili-mobile-message:not([data-bili-private-chat]) .message-content,html.bili-mobile-message:not([data-bili-private-chat]) .message-content__wrapper,html.bili-mobile-message:not([data-bili-private-chat]) .message-content__inner,html.bili-mobile-message:not([data-bili-private-chat]) .im-container{min-width:0!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important;margin:0!important}
@@ -83,10 +124,54 @@ html.bili-mobile-message:not([data-bili-private-chat]) .message-sidebar__title,h
 html.bili-mobile-message:not([data-bili-private-chat]) .message-sidebar__interactions,html.bili-mobile-message:not([data-bili-private-chat]) .message-sidebar__settings{display:flex!important;flex:none!important;padding:0!important;margin:0!important;border:0!important}
 html.bili-mobile-message:not([data-bili-private-chat]) .message-sidebar__item{flex:none!important;padding:12px!important}
 html.bili-mobile-message:not([data-bili-private-chat]) .message-header{width:100%!important;box-sizing:border-box!important}
+html[data-bili-inline-chat] :is(#bili-mobile-web-nav,#bili-language-host){display:none!important}
 html.bili-mobile-message:not([data-bili-private-chat]) [class^="_IM_"]{width:100%!important;min-width:0!important;max-width:100%!important;height:calc(100dvh - 190px)!important}
 html.bili-mobile-message:not([data-bili-private-chat]) [class^="_IM_"]>[class^="_Sidebar_"],html.bili-mobile-message:not([data-bili-private-chat]) [class^="_IM_"]>[class^="_Main_"]{width:100%!important;min-width:0!important;max-width:100%!important;flex:1 1 100%!important}
 html.bili-mobile-message:not([data-bili-private-chat]) .whisper [class^="_IM_"]>[class^="_Main_"]{display:none!important}
 
+}
+
+html.bili-mobile-web{
+ --bili-nav-inset-bottom:calc(var(--bili-nav-h,60px) * var(--bili-nav-unit,1) + env(safe-area-inset-bottom));
+}
+/* Keep the five actions centered, away from Android's transient rotation button.
+   Preserve at least 44 logical px per action even at 320px. Do not change the rail. */
+@media (pointer:coarse){
+ html.bili-mobile-web[data-bili-nav-position=bottom]{
+  --bili-nav-h:48px;--bili-nav-hit:46px;--bili-nav-gap:1px;
+  --bili-nav-pill-w:38px;--bili-nav-pill-h:23px;--bili-nav-glyph:19px;
+ }
+ html.bili-mobile-web[data-bili-nav-position=bottom] #bili-mobile-web-nav{
+  --bili-nav-corner:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px),56px * var(--bili-nav-unit,1));
+  padding-inline:clamp(0px,50% - 110px * var(--bili-nav-unit,1),var(--bili-nav-corner));
+ }
+ html.bili-mobile-web[data-bili-nav-position=bottom] #bili-mobile-web-nav a span{max-width:100%}
+}
+html.bili-mobile-web[data-bili-nav-position=right]{
+ --bili-nav-inset-bottom:env(safe-area-inset-bottom);
+}
+html.bili-mobile-web[data-bili-nav-position=right] body{padding-bottom:var(--bili-nav-inset-bottom)!important}
+html[data-bili-nav-position=right] #bili-mobile-web-nav{
+ left:auto;right:env(safe-area-inset-right);bottom:var(--bili-nav-inset-bottom);
+ flex-direction:column;justify-content:flex-start;align-items:stretch;
+ width:calc(40px * var(--bili-nav-unit,1));height:auto!important;padding:0;
+ max-height:calc(100dvh - var(--bili-nav-inset-bottom) - env(safe-area-inset-top));
+ overflow:auto;scrollbar-width:none;overscroll-behavior:contain;
+ border-left:1px solid #ffffff12;border-radius:calc(12px * var(--bili-nav-unit,1)) 0 0 0;
+}
+html[data-bili-nav-position=right] #bili-mobile-web-nav a{
+ flex:none;gap:calc(1px * var(--bili-nav-unit,1))!important;
+ min-height:calc(38px * var(--bili-nav-unit,1))!important;
+ font-size:calc(10px * var(--bili-nav-unit,1))!important;touch-action:manipulation;
+}
+html[data-bili-nav-position=right] #bili-mobile-web-nav a span{
+ width:calc(28px * var(--bili-nav-unit,1));height:calc(20px * var(--bili-nav-unit,1));
+}
+html[data-bili-nav-position=right] #bili-mobile-web-nav a svg{
+ width:calc(16px * var(--bili-nav-unit,1));height:calc(16px * var(--bili-nav-unit,1));
+}
+html.bili-mobile-web #bili-mobile-web-nav a[data-mobile-me]{
+ touch-action:none;user-select:none;-webkit-touch-callout:none;
 }
 
 html.bili-mobile-space #app,html.bili-mobile-space .space-main,html.bili-mobile-space .space-dynamic,html.bili-mobile-space .space-dynamic__content,html.bili-mobile-space .space-dynamic-inner,html.bili-mobile-space .space-dynamic-inner>.content,html.bili-mobile-space .bili-dyn-list,html.bili-mobile-space .bili-dyn-list__items,html.bili-mobile-space .bili-dyn-list__item,html.bili-mobile-space .bili-dyn-item{min-width:0!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important;margin-left:0!important;margin-right:0!important}
@@ -217,6 +302,48 @@ html.bili-mobile-dynamic-detail .dyn-tabs{padding-inline:12px!important}
 html.bili-mobile-dynamic-detail .bili-dyn-content__orig{padding:10px!important;overflow-wrap:anywhere}
 html.bili-mobile-dynamic-detail .bili-dyn-card-video{min-width:0!important;max-width:100%!important}
 html.bili-mobile-dynamic-detail .bili-dyn-card-video__body{height:auto!important}
+html.bili-mobile-dynamic-detail :is(.horizontal-scroll-album__content,.bili-album__watch__content){touch-action:pan-y!important}
+@media (max-width:699px), (orientation:portrait){
+ html.bili-mobile-dynamic-detail #bili-header-container{display:none!important}
+ html.bili-mobile-dynamic-detail #app>.opus-detail{
+  box-sizing:border-box;width:min(100%,708px)!important;min-width:0!important;margin-inline:auto!important;
+  background:var(--bili-space-bg)!important;color:var(--bili-space-text)
+ }
+ html.bili-mobile-dynamic-detail .opus-detail .right-sidebar-wrap{display:none!important}
+ html.bili-mobile-dynamic-detail .opus-detail :is(.bili-opus-view,.opus-tabs,.opus-module-author,.opus-module-content,.opus-para-pic,.bili-album){
+  box-sizing:border-box;min-width:0!important;max-width:100%!important
+ }
+ html.bili-mobile-dynamic-detail .opus-detail .opus-module-author{padding:14px 12px 10px!important}
+ html.bili-mobile-dynamic-detail .opus-detail .opus-module-author__center{min-width:0}
+ html.bili-mobile-dynamic-detail .opus-detail .opus-module-content{
+  width:100%!important;padding:0 12px 18px!important;color:var(--bili-space-text);overflow-wrap:anywhere
+ }
+ html.bili-mobile-dynamic-detail .opus-detail .bili-comment-container{padding-inline:12px!important}
+ html.bili-mobile-dynamic-detail .opus-detail .opus-module-content :is(p,.bili-rich-text__content){
+  max-height:none!important;-webkit-line-clamp:unset!important;overflow:visible!important
+ }
+ html.bili-mobile-dynamic-detail .opus-detail .opus-pic-view{min-width:0;max-width:100%}
+ html.bili-mobile-dynamic-detail .opus-detail .opus-pic-view .bili-dyn-pic{max-width:100%;height:auto!important}
+ html.bili-mobile-dynamic-detail .opus-detail .opus-pic-view .bili-dyn-pic img{display:block;width:100%;height:auto}
+ html.bili-mobile-dynamic-detail .opus-detail .bili-album__preview{max-width:100%}
+ html.bili-mobile-dynamic-detail .opus-detail .bili-album__preview.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html.bili-mobile-dynamic-detail .opus-detail .bili-album__preview.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+ html.bili-mobile-dynamic-detail .opus-detail .bili-album__preview:is(.grid2,.grid3){grid-auto-rows:auto}
+ html.bili-mobile-dynamic-detail .opus-detail .bili-album__preview:is(.grid2,.grid3)>.bili-album__preview__picture{
+  width:100%;height:auto;aspect-ratio:1;min-width:0
+ }
+ html.bili-mobile-dynamic-detail .opus-detail .opus-module-content :is(.eva3-card,.vote-card-container){
+  box-sizing:border-box;min-width:0;max-width:100%
+ }
+ @supports (zoom:min(1,100cqw / 596px)){
+  html.bili-mobile-dynamic-detail .opus-detail .opus-module-top__album__scroll{padding-inline:44px}
+  html.bili-mobile-dynamic-detail .opus-detail .horizontal-scroll-album{container-type:inline-size}
+  /* The native carousel advances in 596px steps. Scale its viewport and track together. */
+  html.bili-mobile-dynamic-detail .opus-detail .horizontal-scroll-album__content{zoom:min(1,100cqw / 596px)}
+ }
+ html.bili-mobile-dynamic-detail .opus-detail .bili-album__watch__control{flex-wrap:wrap;height:auto}
+ html.bili-mobile-dynamic-detail .opus-detail .bili-album__watch__control__option{padding-inline:6px}
+}
 html.bili-mobile-dynamic :is(.nav-search-input,.center-search-container input[type=search])::placeholder{color:transparent!important;opacity:0!important}
 html.bili-mobile-dynamic .nav-search-placeholder{visibility:hidden!important}
 html.bili-mobile-dynamic .bili-dyn-item__body:has(.bili-dyn-card-video+.bili-ja-zh-original){margin-block-end:0!important;padding-block-end:0!important}
@@ -293,7 +420,7 @@ html.bili-mobile-web:not([data-bili-show-video-promotions]) .video-container-v1 
 html.bili-mobile-space .space-float{display:none!important}
 
 @media (max-width:699px), (orientation:portrait){
-html.bili-mobile-web .video-container-v1{display:flex!important;flex-direction:column!important;gap:0!important}
+html.bili-mobile-web .video-container-v1{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;gap:0!important}
 html.bili-mobile-web .video-container-v1>.left-container,html.bili-mobile-web .video-container-v1>.right-container,html.bili-mobile-web .video-container-v1>.right-container>.right-container-inner{display:contents!important}
 html.bili-mobile-web .video-container-v1 .player-wrap{order:-3!important}
 html.bili-mobile-web .video-container-v1 #bili-mobile-shortcuts{order:-2!important}
@@ -327,7 +454,7 @@ html.bili-mobile-web .video-container-v1 #bgm-entry{order:7!important}
 html.bili-mobile-web .video-container-v1 .video-pod-above-modules{order:8!important}
 html.bili-mobile-web .video-container-v1 .rcmd-tab{order:9!important;width:100%!important;min-width:0!important;box-sizing:border-box!important}
 html.bili-mobile-web .video-container-v1 #commentapp{order:10!important;width:100%!important}
-html.bili-mobile-web .video-container-v1 .left-container>.player-wrap{order:-3!important}
+html.bili-mobile-web .video-container-v1 .left-container :is(.bili-mobile-video-header,.player-wrap){order:-3!important}
 html.bili-mobile-web .video-container-v1 .video-info-container .show-more{display:none!important}
 html.bili-mobile-web .video-container-v1[data-mobile-description-expanded="true"] .video-desc-container .basic-desc-info,html.bili-mobile-web .video-container-v1[data-mobile-description-expanded="true"] .video-desc-container .desc-info-text{max-height:none!important;overflow:visible!important;-webkit-line-clamp:unset!important}
 html.bili-mobile-web .video-container-v1 .video-title{font-size:17px!important;line-height:1.4!important;overflow:hidden!important;white-space:normal!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:1!important}
@@ -396,16 +523,42 @@ html[data-bili-recommend-uploader-links] .rcmd-tab .video-page-card-small .upnam
   cursor:pointer
 }
 html[data-bili-recommend-space] .rcmd-tab
-  :is(.next-play>.video-page-card-small,.rec-list>.video-page-card-small:nth-child(-n+3 of .video-page-card-small)){
+  :is(.next-play,.rec-list)>.video-page-card-small{
   margin-block-end:12px
 }
+/* The loaded row's margins contribute -2px with the card spacing above. */
 html[data-bili-recommend-space] .rcmd-tab
-  :is(.next-play>.video-page-card-small,.rec-list>.video-page-card-small:nth-child(-n+3 of .video-page-card-small)):not(:has(+.bili-ja-zh-original))::after{
+  :is(.next-play,.rec-list)>.video-page-card-small:not(:has(+.bili-ja-zh-original))::after{
   content:"";display:block;block-size:max(0px,calc(var(--bili-recommend-space) - 2px))
 }
 html[data-bili-recommend-space] .rcmd-tab
-  :is(.next-play>.video-page-card-small,.rec-list>.video-page-card-small:nth-child(-n+3 of .video-page-card-small))+.bili-ja-zh-original{
+  :is(.next-play,.rec-list)>.video-page-card-small+.bili-ja-zh-original{
   min-block-size:var(--bili-recommend-space)
+}
+/* Same two slots as the hydrated translation. Never insert children into SSR cards. */
+html[data-bili-recommend-space] .rcmd-tab :is(.next-play,.rec-list) >
+.video-page-card-small:is([data-bili-early-ja],[data-bili-early-en]):not(:has(+.bili-ja-zh-original)){
+ position:relative
+}
+html[data-bili-recommend-space] .rcmd-tab :is(.next-play,.rec-list) >
+.video-page-card-small[data-bili-early-ja]:not(:has(+.bili-ja-zh-original))::before,
+html[data-bili-recommend-space] .rcmd-tab :is(.next-play,.rec-list) >
+.video-page-card-small[data-bili-early-en]:not(:has(+.bili-ja-zh-original))::after{
+ display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--bili-lead-lines,2);
+ overflow:hidden;overflow-wrap:anywhere;white-space:pre-wrap;text-align:left;
+ box-sizing:border-box;inline-size:calc(50% - 6px);block-size:var(--bili-recommend-space);
+ font-weight:400;line-height:1.12;pointer-events:none
+}
+html[data-bili-recommend-space] .rcmd-tab :is(.next-play,.rec-list) >
+.video-page-card-small[data-bili-early-ja]:not(:has(+.bili-ja-zh-original))::before{
+ content:attr(data-bili-early-ja);position:absolute;left:0;bottom:-8px;
+ color:var(--bili-color-recommend-ja,var(--text2,#8293a4));font-size:var(--bili-lead-ja,13px)
+}
+html[data-bili-recommend-space] .rcmd-tab :is(.next-play,.rec-list) >
+.video-page-card-small[data-bili-early-en]:not(:has(+.bili-ja-zh-original))::after{
+ content:attr(data-bili-early-en);position:relative;top:8px;margin:-2px 0 0 auto;
+ border-left:1px solid #00aeec;padding-left:6px;
+ color:var(--bili-color-recommend-en,var(--text2,#8293a4));font-size:var(--bili-lead-en,13px)
 }
 html.bili-mobile-web .rcmd-tab .recommend-list-v1[data-bili-auto-recommendations] > .rec-list{
  height:auto!important;transition:none!important;overflow:visible!important
@@ -424,11 +577,7 @@ html.bili-mobile-web .player-wrap .bpx-player-container:not(.bpx-state-mini):not
 html.bili-mobile-web .player-wrap .bpx-player-container:not(.bpx-state-mini):not([data-screen="mini"]) :is(video,bwp-video){
   position:absolute!important;inset:0!important;margin:0!important;
   width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
-  transform:none!important;object-fit:cover!important;object-position:center!important
-}
-html.bili-mobile-web .player-wrap .bpx-player-container:not(.bpx-state-mini):not([data-screen="mini"]) video[data-bili-portrait-video],
-html.bili-mobile-web[data-bili-portrait-page] .player-wrap .bpx-player-container:not(.bpx-state-mini):not([data-screen="mini"]) :is(video,bwp-video){
-  object-fit:contain!important
+  transform:none!important;object-fit:contain!important;object-position:center!important
 }
 /* Use the fullscreen viewport immediately, including while Android rotates. */
 html.bili-mobile-web :fullscreen:is(.bpx-player-container,.bpx-player-video-wrap,.bpx-player-video-area),
@@ -449,20 +598,59 @@ html.bili-mobile-web :fullscreen .player-wrap .bpx-player-container:not(.bpx-sta
   object-fit:contain!important;object-position:center!important
 }
 html.bili-mobile-web :is(.fixed-sidenav,.fixed-sidenav-storage,.video-fixed-sidenav,.customer-service-float,.customer-service-entry,.bili-customer-service,.bili-customer-service-float,#customer-service-widget,[data-testid="customer-service-float"]){display:none!important}
-html.bili-mobile-web :is(.up-panel-container,.up-info-container) :is(.user-card,.up-info-card,.up-hover-card,.bili-user-profile,.bili-user-profile-view,bili-user-profile){display:none!important}
+/* Touch video only. Hide the body-level portal even when it is mounted late. */
+html.bili-mobile-web[data-bili-touch-viewport] body:has(.video-container-v1)>.usercard-wrap,
+html.bili-mobile-web[data-bili-touch-viewport] .video-container-v1 :is(.up-panel-container,.up-info-container) :is(.user-card,.up-info-card,.up-hover-card,.bili-user-profile,.bili-user-profile-view,bili-user-profile){display:none!important}
 /* A single canvas and control row, present before the native player initializes. */
 html.bili-mobile-web .video-container-v1 .player-wrap{
   --mobile-player-bar-height:46px;
-  position:relative;aspect-ratio:16/9!important;height:auto!important;
+  position:relative;aspect-ratio:1 / var(--bili-inline-hw,0.5625)!important;height:auto!important;
   box-sizing:content-box!important;align-self:start!important;min-height:0!important;
   padding:0 0 var(--mobile-player-bar-height)!important;background:#151b1f
 }
 html.bili-mobile-web[data-bili-portrait-page],html.bili-mobile-web[data-bili-portrait-page] body{overflow-anchor:none}
 html.bili-mobile-web[data-bili-portrait-page] .video-container-v1 .player-wrap{
-  height:clamp(56.25vw,calc(var(--bili-portrait-height,70dvh) - var(--bili-portrait-scroll,0px)),100dvh)!important;
+  height:max(56.25vw,70dvh)!important;
   aspect-ratio:auto!important
 }
-.bili-mobile-seek-time{text-align:center}
+/* Pin the page's own player slot before the media and playback events exist. */
+@media (max-width:699px),(pointer:coarse){
+  html.bili-mobile-web:has(.video-container-v1 > .left-container .player-wrap),
+  html.bili-mobile-web:has(.video-container-v1 > .left-container .player-wrap) body{
+    overflow-x:clip!important
+  }
+  html.bili-mobile-web .video-container-v1 > .left-container{--bili-first-frame-height:calc(100vw * var(--bili-inline-hw,0.5625))}
+  html.bili-mobile-web[data-bili-portrait-page] .video-container-v1 > .left-container{
+    --bili-first-frame-height:max(56.25vw,70dvh)
+  }
+  html.bili-mobile-web:not([data-mobile-app-active],[data-bili-mobile-me],[data-bili-fast-full],:has(:fullscreen)) .video-container-v1 :is(.left-container,.bili-mobile-video-header) > .player-wrap:not([data-bili-mobile-floating],:has(.bpx-player-container:is([data-screen="mini"],[data-screen="web"],[data-screen="full"],.bpx-state-mini,[data-bili-fast-full]))){
+    position:sticky!important;top:var(--bili-player-sticky-top,0px)!important;z-index:25
+  }
+  html.bili-mobile-web:not([data-mobile-app-active],[data-bili-mobile-me],[data-bili-fast-full],:has(:fullscreen)) .video-container-v1 :is(.left-container,.bili-mobile-video-header) > .player-wrap:not([data-bili-mobile-floating],:has(.bpx-player-container:is([data-screen="mini"],[data-screen="web"],[data-screen="full"],.bpx-state-mini,[data-bili-fast-full]))) + #bili-mobile-video-tabs{
+    inset-block-start:var(--bili-video-tab-top,calc(var(--bili-first-frame-height) + 46px))
+  }
+}
+@media (max-width:699px) and (orientation:portrait){
+  /* Use the same scroll boundary while the site is still mounting the player. */
+  html.bili-mobile-web[data-bili-portrait-page] .video-container-v1 > .left-container:not([data-bili-inline-header]){
+    --bili-player-sticky-top:calc(56.25vw - var(--bili-first-frame-height))
+  }
+  html.bili-mobile-web:not([data-mobile-app-active],[data-bili-mobile-me],[data-bili-fast-full],:has(:fullscreen))
+    .video-container-v1 .bili-mobile-video-header:not(:has(> .player-wrap[data-bili-mobile-floating],.bpx-player-container:is([data-screen="mini"],[data-screen="web"],[data-screen="full"],.bpx-state-mini,[data-bili-fast-full]))){
+    display:block;position:sticky;top:var(--bili-player-sticky-top,0px);z-index:27;
+    flex:none;width:100%;min-width:0
+  }
+  html.bili-mobile-web:not([data-mobile-app-active],[data-bili-mobile-me],[data-bili-fast-full],:has(:fullscreen))
+    .video-container-v1 .bili-mobile-video-header > .player-wrap:not([data-bili-mobile-floating],:has(.bpx-player-container:is([data-screen="mini"],[data-screen="web"],[data-screen="full"],.bpx-state-mini,[data-bili-fast-full]))){
+    position:relative!important;top:auto!important
+  }
+  html.bili-mobile-web .bili-mobile-video-header > #bili-mobile-video-tabs{position:relative;inset-block-start:auto!important}
+}
+@media (min-width:700px) and (orientation:landscape){
+  html.bili-mobile-web .video-container-v1 > .left-container > .bili-mobile-video-header > .player-wrap{
+    grid-column:1!important;grid-row:1!important;min-width:0!important
+  }
+}
 .bili-mobile-seek-frame{width:116px;margin:0 auto 5px;border-radius:5px;background-repeat:no-repeat}
 .bili-mobile-seek-frame[hidden]{display:none!important}
 html.bili-mobile-web .video-container-v1 .player-wrap > #bilibili-player-placeholder{
@@ -506,7 +694,66 @@ html.bili-mobile-web[data-bili-startup-poster] .player-wrap:not(:has(video[data-
   visibility:hidden!important
 }
 
+/* A floating player leaves the inline header, so its height cannot pin the tabs. */
+@media (max-width:699px),(any-pointer:coarse){
+  html.bili-mobile-web .video-container-v1 .player-wrap[data-bili-mobile-floating]{
+    position:relative!important;height:0!important;aspect-ratio:auto!important;padding:0!important;
+    z-index:auto!important;overflow:visible!important
+  }
+  html.bili-mobile-web .player-wrap[data-bili-mobile-floating] :is(#bilibili-player-placeholder,#bili-mobile-shortcuts,.bili-touch-controls,.bili-mobile-resume-playback){
+    display:none!important
+  }
+  html.bili-mobile-web .player-wrap[data-bili-mobile-floating="pip"]{overflow:clip!important}
+  html.bili-mobile-web .player-wrap[data-bili-mobile-floating="mini"] .bpx-player-container:is([data-screen="mini"],.bpx-state-mini){
+    position:fixed!important;width:min(42vw,180px)!important;height:auto!important;aspect-ratio:16/9!important;
+    min-height:0!important;max-height:none!important;margin-block-end:calc(18px + env(safe-area-inset-bottom));
+    border-radius:8px;overflow:hidden
+  }
+  html.bili-mobile-web .player-wrap[data-bili-mobile-floating="mini"] .bpx-player-mini-close{opacity:1}
+  html.bili-mobile-web:not([data-bili-allow-small-window]) .video-container-v1 :is(.bpx-player-ctrl-pip,.bpx-player-ctrl-setting-pip){
+    display:none!important
+  }
+}
+
 /* Translation controls remain visible only inside the assistant's shadow panel. */
 html.bili-mobile-web :is(#bili-ja-zh-toggle,#bili-translation-settings){display:none!important}
 
 @media(max-width:699px),(orientation:portrait){html.bili-mobile-web .video-container-v1 :is(.video-pod,#multi_page){display:none!important}}
+
+/* Shared surface and typography for the web client and the retained native player. */
+html.bili-mobile-web {
+ color-scheme:dark;
+ --bg1:#151b1f!important;--bg2:#20292f!important;--bg3:#28343b!important;
+ --text1:#e4edf0!important;--text2:#95a5ae!important;--text3:#82939d!important;
+ --line_regular:#ffffff12!important;--line_light:#ffffff0d!important;
+ --graph_bg_regular:#20292f!important;--graph_bg_thin:#151b1f!important;
+ --brand_blue:#99d7e6!important;
+ background:#151b1f!important;color:#e4edf0!important;
+}
+html.bili-mobile-web body,html.bili-mobile-web #app{background:#151b1f!important;color:#e4edf0!important}
+html.bili-mobile-web .video-container-v1,html.bili-mobile-web .video-info-container,
+html.bili-mobile-web .up-panel-container,html.bili-mobile-web .video-toolbar-container,
+html.bili-mobile-web .video-desc-container,html.bili-mobile-web .video-tag-container,
+html.bili-mobile-web .right-container,html.bili-mobile-web .right-container-inner,
+html.bili-mobile-web .bpx-player-sending-bar {background:#151b1f!important;color:#e4edf0!important}
+html.bili-mobile-web .video-toolbar-container{border-color:#ffffff12!important}
+html.bili-mobile-web .video-title,html.bili-mobile-web .bili-video-card__info--tit{color:#e4edf0!important}
+html.bili-mobile-web .message-bgc,html.bili-mobile-web .message-bg{background:#151b1f!important}
+
+/* Hide only the outgoing list. Keep its slot; no second card tree. */
+html.bili-mobile-web .rcmd-tab[data-bili-related-stale] .recommend-list-v1{visibility:hidden!important;pointer-events:none!important;position:relative}
+/* Contain the profile decoration within the same 48px touch target as a plain avatar. */
+html.bili-mobile-web .video-container-v1 .up-info-container :is(.up-info--left,.up-avatar-wrap,.up-avatar){
+  flex:0 0 48px!important;width:48px!important;height:48px!important;
+  min-width:0!important;min-height:0!important;max-width:48px!important;max-height:48px!important;
+  box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;
+}
+html.bili-mobile-web .video-container-v1 .up-info-container .up-avatar-wrap .bili-avatar{
+  width:46px!important;height:46px!important;transform:none!important;flex:none!important;
+}
+html.bili-mobile-web .video-container-v1 .up-info-container .up-avatar-wrap .bili-avatar-pendent-dom{
+  width:100%!important;height:100%!important;inset:0!important;transform:none!important;
+}
+html.bili-mobile-web .video-container-v1 .up-info-container .up-avatar-wrap .bili-avatar-pendent-dom img{
+  width:100%!important;height:100%!important;object-fit:contain!important;
+}

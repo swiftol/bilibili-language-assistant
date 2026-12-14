@@ -1455,6 +1455,9 @@ function objectDifferent(obj1, obj2) {
     return false;
 }
 
+const videoCardSelector = "div.bili-video-card, div.video-page-card-small, li.bili-rank-list-video__item, div.video-card, li.rank-item, div.video-card-reco, div.video-card-common, div.rank-wrap";
+const playerPromotionSelector = "#slide_ad,.ad-report,.video-page-game-card-small,.video-page-special-card-small,.video-page-operator-card-small,.pop-live-small-mode,.activity-m-v1,.video-card-ad-small";
+
 // 获取视频元素
 function getVideoElements() {
     // // 获取所有有可能是视频元素的标签 （BewlyBewly插件的首页特殊处理）
@@ -1483,7 +1486,7 @@ function getVideoElements() {
         // div.video-card-reco 旧版首页推送(https://www.bilibili.com/)
         // div.video-card-common 旧版首页分区(https://www.bilibili.com/)
         // div.rank-wrap 旧版首页分区右侧排行(https://www.bilibili.com/)
-        "div.bili-video-card, div.video-page-card-small, li.bili-rank-list-video__item, div.video-card, li.rank-item, div.video-card-reco, div.video-card-common, div.rank-wrap"
+        videoCardSelector
     );
 
     // 过滤掉没有包含a标签的元素
@@ -2606,18 +2609,7 @@ function hideNonVideoElements() {
     if (/\/(?:video)\//.test(window.location.pathname)) {
         // 全是视频播放页里面的广告
         document
-            .querySelectorAll(
-                `
-            div#slide_ad,
-            .ad-report,
-            div.video-page-game-card-small,
-            div.video-page-special-card-small,
-            div.video-page-operator-card-small,
-            div.pop-live-small-mode,
-            div.activity-m-v1,
-            div.video-card-ad-small
-            `
-            )
+            .querySelectorAll(playerPromotionSelector)
             .forEach((el) => el.classList.add("hideAD")); // 使用 CSS 类替代直接样式操作
     }
 }
@@ -2839,7 +2831,8 @@ function FuckYouBilibiliRecommendationSystem() {
     }
 
     // 获取所有热搜项元素
-    const trendingItemElements = getTrendingItemElements();
+    const trendingItemElements = blockedParameter.blockedTrendingItem_Switch ||
+        blockedParameter.blockedTrendingItemByTitleTag_Switch ? getTrendingItemElements() : [];
 
     // 遍历每个热搜项元素
     trendingItemElements.forEach((trendingItemElement) => {
@@ -2867,8 +2860,6 @@ function FuckYouBilibiliRecommendationSystem() {
         return;
     }
 
-    // 获取所有包含B站视频的元素
-    const videoElements = getVideoElements();
     const rules = blockedParameter;
     const needsVideoDetail = rules.blockedChargingExclusive_Switch || rules.blockedPortraitVideo_Switch ||
         (rules.blockedAboveFavoriteCoinRatio_Switch && rules.blockedAboveFavoriteCoinRatio > 0) ||
@@ -2882,6 +2873,15 @@ function FuckYouBilibiliRecommendationSystem() {
     const needsUpDetail = (rules.blockedBelowUpLevel_Switch && rules.blockedBelowUpLevel > 0) ||
         (rules.blockedBelowUpFans_Switch && rules.blockedBelowUpFans > 0) ||
         (rules.blockedUpSigns_Switch && rules.blockedUpSigns_Array.length > 0);
+    const hasCardRules = needsVideoDetail || needsUpName || needsUpDetail ||
+        rules.blockedFilteredCommentsVideo_Switch ||
+        (rules.blockedTitle_Switch && rules.blockedTitle_Array.length > 0) ||
+        (rules.blockedTag_Switch && rules.blockedTag_Array.length > 0) ||
+        (rules.doubleBlockedTag_Switch && rules.doubleBlockedTag_Array.length > 0) ||
+        (rules.blockedTopComment_Switch && rules.blockedTopComment_Array.length > 0);
+    // Previously processed cards still need the normal cleanup after rules change.
+    if (!hasCardRules && !rules.consoleOutputLog_Switch && !Object.keys(videoInfoDict).length) return;
+    const videoElements = getVideoElements();
 
     // 遍历每个视频元素
     for (let videoElement of videoElements) {
@@ -3065,12 +3065,18 @@ if (document.readyState === 'complete') scheduleScan();
 else window.addEventListener('load', scheduleScan, {once:true});
 window.addEventListener('resize', scheduleScan, {passive:true});
 document.addEventListener('visibilitychange', scheduleScan);
+const playerScanTargets = videoCardSelector + ',' + playerPromotionSelector + ',.rcmd-tab,.trending,.floor-single-card,.feed-card,.bili-feed-card';
 new MutationObserver(records => {
+    if (pendingScan || !needsNativeScan()) return;
+    const playerPage = /\/video\//.test(location.pathname);
+    const ignored = '.player-wrap,.bpx-player-container,.blockedOverlay,.bili-ja-zh-original';
     if (records.some(record => {
         if (record.attributeName === 'data-server-rendered') return true;
         const target = record.target;
-        return target instanceof Element && !target.closest('.player-wrap,.bpx-player-container,.blockedOverlay,.bili-ja-zh-original') &&
-            [...record.addedNodes, ...record.removedNodes].some(node => node instanceof Element && !node.matches('.blockedOverlay,.bili-ja-zh-original'));
+        if (!(target instanceof Element) || target.closest(ignored) || (playerPage && target.closest('#commentapp'))) return false;
+        const withinTarget = !playerPage || target.closest(playerScanTargets);
+        return [...record.addedNodes, ...record.removedNodes].some(node => node instanceof Element &&
+            !node.matches(ignored) && (withinTarget || node.matches(playerScanTargets) || node.querySelector(playerScanTargets)));
     })) scheduleScan();
 }).observe(document.body, {childList:true,subtree:true,attributes:true,attributeFilter:['data-server-rendered']});
 })();

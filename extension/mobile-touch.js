@@ -1,7 +1,6 @@
 (() => {
   const coarse = matchMedia('(any-pointer: coarse)');
   let lastTouch = -Infinity;
-  let startTap,previousTap;
 
   if (coarse.matches || navigator.maxTouchPoints > 0) {
     document.documentElement.setAttribute('data-bili-touch-viewport','');
@@ -26,49 +25,98 @@
       if (viewport.parentNode !== head) head.prepend(viewport);
       if (translation.parentNode !== head) head.append(translation);
       if (viewport.name !== 'viewport') viewport.name = 'viewport';
-      if (viewport.content !== content) viewport.content = content;
+      // Blink may keep a removed viewport active. Reapply once per conflicting
+      // batch, not on every mutation caused by our own attribute update.
+      let replaced = false;
       for (const other of head.querySelectorAll('meta[name="viewport" i]')) {
-        if (other !== viewport) other.remove();
+        if (other === viewport) continue;
+        other.remove();
+        replaced = true;
       }
+      if (replaced || viewport.content !== content) viewport.setAttribute("content", content);
     }
 
     new MutationObserver(syncViewport).observe(document.documentElement, { childList: true });
     syncViewport();
   }
 
-  window.addEventListener('touchstart',event=>{
-    lastTouch=performance.now();
-    if(event.touches.length!==1){
-      startTap=previousTap=null;
-      if(event.cancelable)event.preventDefault();
-      return;
-    }
-    const {identifier,clientX:x,clientY:y}=event.touches[0];
-    startTap={identifier,x,y,time:lastTouch};
-    const target=event.target;
-    const playerSurface=document.fullscreenElement?.tagName!=='VIDEO' &&
-      target.closest?.('.bpx-player-video-area') &&
-      !target.closest('.bpx-player-control-wrap,.bili-touch-control-bottom,#bili-dual-native,#bili-dual-subtitle-overlay,.bili-dm-kana,button,input,select');
-    const secondTap=previousTap&&lastTouch-previousTap.time<420&&
-      Math.hypot(x-previousTap.x,y-previousTap.y)<48;
-    // The player handles pointer events. Cancel its native touch gesture before Vivaldi can zoom.
-    if((playerSurface||secondTap)&&event.cancelable)event.preventDefault();
-  },{capture:true,passive:false});
+  if ((coarse.matches || navigator.maxTouchPoints > 0) && window.top === window) bindCommentPhotoBack();
 
-  window.addEventListener('touchend',event=>{
+  function bindCommentPhotoBack() {
+    const marker = 'biliMobileCommentPhoto';
+    let entry, parentKey, parentUrl, leaving, viewer, opener, observer, timeout;
+    function stopWatching() {
+      observer?.disconnect();
+      clearTimeout(timeout);
+    }
+    function watch(thumbnail) {
+      if (viewer?.isConnected) return;
+      stopWatching();
+      const url = location.href;
+      function sync() {
+        if (location.href !== url) { stopWatching(); viewer = null; return; }
+        if (viewer) {
+          if (viewer.isConnected) return;
+          viewer = null;
+          stopWatching();
+          if (entry && history.state?.[marker] === entry) {
+            leaving = true;
+            history.back();
+          }
+          return;
+        }
+        viewer = document.querySelector('.pswp.pswp--open');
+        if (!viewer) return;
+        clearTimeout(timeout);
+        opener = new WeakRef(thumbnail);
+        if (!entry || history.state?.[marker] !== entry) {
+          parentKey = window.navigation?.currentEntry?.key;
+          parentUrl = location.href;
+          entry = crypto.randomUUID();
+          history.pushState({...history.state, [marker]: entry}, '');
+        }
+      }
+      // The site's PhotoSwipe adds and removes its root directly under body.
+      observer = new MutationObserver(sync);
+      observer.observe(document.body, {childList: true});
+      timeout = setTimeout(stopWatching, 15000);
+      sync();
+    }
+    document.addEventListener('click', event => {
+      const path = event.composedPath();
+      if (path.some(node => node.localName === 'bili-comment-pictures-renderer')) watch(path[0]);
+    }, true);
+    window.addEventListener('popstate', event => {
+      if (!entry || !event.isTrusted) return;
+      if (event.state?.[marker] === entry) {
+        const source = opener?.deref();
+        if (!viewer && source?.isConnected) {
+          event.stopImmediatePropagation();
+          source.click();
+        }
+        return;
+      }
+      if ((!viewer && !leaving) || location.href !== parentUrl ||
+          (parentKey && window.navigation?.currentEntry?.key !== parentKey)) return;
+      leaving = false;
+      // The URL and comment tab are unchanged. Keep their route handlers idle.
+      event.stopImmediatePropagation();
+      if (!viewer) return;
+      const closing = viewer;
+      // During its opening animation PhotoSwipe ignores close. Retry locally
+      // until it accepts the action, including when Back is pressed immediately.
+      const deadline = performance.now() + 1800;
+      function closePhoto() {
+        if (viewer !== closing || !closing.isConnected || closing.classList.contains('pswp--closing')) return;
+        closing.querySelector('.pswp__button--close')?.click();
+        if (performance.now() < deadline) setTimeout(closePhoto, 80);
+      }
+      closePhoto();
+    }, true);
+  }
+  window.addEventListener('touchstart',()=>{
     lastTouch=performance.now();
-    const start=startTap;
-    startTap=null;
-    const end=start&&Array.from(event.changedTouches).find(touch=>touch.identifier===start.identifier);
-    if(!end||event.touches.length||lastTouch-start.time>380||Math.hypot(end.clientX-start.x,end.clientY-start.y)>12){previousTap=null;return;}
-    const tap={x:end.clientX,y:end.clientY,time:lastTouch};
-    if(previousTap&&tap.time-previousTap.time<420&&Math.hypot(tap.x-previousTap.x,tap.y-previousTap.y)<48){
-      // Chromium may synthesize a browser zoom even after the player's pointerup handler.
-      if(event.cancelable)event.preventDefault();
-      previousTap=null;
-    }else previousTap=tap;
-  },{capture:true,passive:false});
-  window.addEventListener('touchcancel',()=>{startTap=previousTap=null;},{capture:true,passive:true});
+  },{capture:true,passive:true});
 
   window.addEventListener('contextmenu', event => {
     const touch = event.pointerType === 'touch' || event.sourceCapabilities?.firesTouchEvents ||

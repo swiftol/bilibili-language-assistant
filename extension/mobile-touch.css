@@ -19,3 +19,16 @@
 :root[data-bili-touch-viewport] :where(*) {
   touch-action: pan-x pan-y;
 }
+
+:root[data-bili-touch-viewport] :is(
+  #bilibili-player-placeholder,
+  .bpx-player-video-area, .bpx-player-video-wrap, .bpx-player-video-perch, .bpx-player-state-wrap,
+  .bpx-player-container video, .bpx-player-container bwp-video
+) {
+  touch-action: none !important;
+}
+
+/* Let the site's fullscreen photo viewer handle dragging and zoom gestures. */
+:root[data-bili-touch-viewport] :is(.pswp.pswp--open,.pswp--open .pswp__scroll-wrap) {
+  touch-action: none !important;
+}

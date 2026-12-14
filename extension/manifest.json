@@ -1,27 +1,43 @@
 {
   "manifest_version": 3,
   "name": "B站语言助手 · 手机网页实验版",
-  "version": "0.8.26",
+  "version": "0.8.161",
   "description": "PiliPlus 风格的 B站手机网页客户端，支持推荐、热门、动态、个人中心和多语言播放器。",
   "background": {
     "service_worker": "page-scale-worker.js"
   },
   "content_scripts": [
     {
-      "matches": ["https://message.bilibili.com/*"],
-      "css": ["mobile-private-chat.css"],
-      "js": ["mobile-private-chat.js"],
+      "matches": [
+        "https://www.bilibili.com/*",
+        "https://message.bilibili.com/*"
+      ],
+      "css": [
+        "mobile-private-chat.css"
+      ],
+      "all_frames": true,
       "run_at": "document_start"
     },
     {
-      "matches": ["https://*.bilibili.com/*"],
-      "css": ["mobile-touch.css"],
-      "js": ["mobile-touch.js"],
+      "matches": [
+        "https://message.bilibili.com/*"
+      ],
+      "js": [
+        "mobile-private-chat.js"
+      ],
+      "all_frames": true,
       "run_at": "document_start"
     },
     {
-      "matches": ["https://www.bilibili.com/*"],
-      "js": ["mobile-video-codec.js"],
+      "matches": [
+        "https://*.bilibili.com/*"
+      ],
+      "css": [
+        "mobile-touch.css"
+      ],
+      "js": [
+        "mobile-touch.js"
+      ],
       "run_at": "document_start"
     },
     {
@@ -29,8 +45,7 @@
         "https://*.bilibili.com/*"
       ],
       "js": [
-        "integrations/comment-region.js",
-        "mobile-account-main.js"
+        "main-all.js"
       ],
       "run_at": "document_start",
       "world": "MAIN"
@@ -43,27 +58,13 @@
         "https://space.bilibili.com/*",
         "https://search.bilibili.com/*"
       ],
-      "css": [
-        "mobile-critical.css",
-        "mobile-theme.css"
-      ],
       "js": [
-        "mobile-video-route.js",
-        "page-scale-config.js",
-        "page-scale-content.js",
-        "mobile-app-start.js",
-        "text-colors.js",
-        "mobile-button-settings.js",
-        "mobile-tab-motion.js",
-        "mobile-player-layout.js",
-        "mobile-seek-frames.js",
-        "mobile-shortcuts.js",
-        "mobile-episode-drawer.js",
-        "mobile-layout.js",
-        "mobile-account-ui.js",
-        "mobile-app-ui.js"
+        "start.js"
       ],
-      "run_at": "document_start"
+      "run_at": "document_start",
+      "css": [
+        "start.css"
+      ]
     },
     {
       "matches": [
@@ -76,15 +77,14 @@
     },
     {
       "matches": [
-        "https://www.bilibili.com/*"
+        "https://www.bilibili.com/*",
+        "https://t.bilibili.com/*",
+        "https://space.bilibili.com/*",
+        "https://search.bilibili.com/*",
+        "https://message.bilibili.com/*"
       ],
       "js": [
-        "watch-later-route.js",
-        "mobile-video-startup.js",
-        "bridge.js",
-        "favorites-bridge.js",
-        "danmaku-bridge.js",
-        "mobile-comments-main.js"
+        "main.js"
       ],
       "run_at": "document_start",
       "world": "MAIN"
@@ -98,100 +98,10 @@
         "https://message.bilibili.com/*"
       ],
       "js": [
-        "mobile-dynamic-comments-main.js",
-        "bilingual.js"
-      ],
-      "run_at": "document_start",
-      "world": "MAIN"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*",
-        "https://t.bilibili.com/*",
-        "https://space.bilibili.com/*",
-        "https://search.bilibili.com/*",
-        "https://message.bilibili.com/*"
-      ],
-      "js": [
-        "kana.js"
+        "support.js"
       ],
       "run_at": "document_start",
       "world": "ISOLATED"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*"
-      ],
-      "js": [
-        "watch-later-route.js",
-        "core.js",
-        "native.js",
-        "stereo.js",
-        "player-ui.js",
-        "auto-quality.js",
-        "integrations/player-plugins.js"
-      ],
-      "run_at": "document_idle"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*",
-        "https://t.bilibili.com/*",
-        "https://space.bilibili.com/*"
-      ],
-      "js": [
-        "panel-theme.js",
-        "unified-ui.js"
-      ],
-      "run_at": "document_idle"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*",
-        "https://t.bilibili.com/*",
-        "https://space.bilibili.com/*"
-      ],
-      "js": [
-        "mobile-ui.js"
-      ],
-      "run_at": "document_idle"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*"
-      ],
-      "js": [
-        "video-card-context.js",
-        "card-actions.js",
-        "wheel-config.js",
-        "wheel-settings.js",
-        "gestures.js",
-        "selection-compat.js"
-      ],
-      "run_at": "document_start"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*"
-      ],
-      "js": [
-        "external-panel.js",
-        "danmaku.js"
-      ],
-      "run_at": "document_idle"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*"
-      ],
-      "js": [
-        "mobile-playback-controls.js",
-        "mobile-gestures.js",
-        "mobile-refine.js",
-        "mobile-detail-ui.js",
-        "mobile-orientation.js"
-      ],
-      "run_at": "document_idle"
     },
     {
       "matches": [
@@ -205,46 +115,29 @@
         "https://link.bilibili.com/*"
       ],
       "js": [
-        "integrations/blocker.js"
+        "idle.js"
       ],
       "run_at": "document_idle"
-    },
-    {
-      "matches": [
-        "https://www.bilibili.com/*",
-        "https://t.bilibili.com/*",
-        "https://space.bilibili.com/*",
-        "https://search.bilibili.com/*",
-        "https://message.bilibili.com/*"
-      ],
-      "js": [
-        "page-fonts.js"
-      ],
-      "run_at": "document_start"
-    }
-  ],
-  "web_accessible_resources": [
-    {
-      "resources": [
-        "vendor/dict/*"
-      ],
-      "matches": [
-        "https://www.bilibili.com/*",
-        "https://t.bilibili.com/*",
-        "https://space.bilibili.com/*"
-      ]
     }
   ],
   "permissions": [
     "storage",
+    "alarms",
     "activeTab",
     "scripting",
     "declarativeNetRequest"
   ],
-  "host_permissions": ["https://*.bilibili.com/*"],
+  "host_permissions": [
+    "https://*.bilibili.com/*",
+    "https://bsb.prts.cc/*"
+  ],
   "declarative_net_request": {
     "rule_resources": [
-      {"id": "mobile_site", "enabled": true, "path": "mobile-site-rules.json"}
+      {
+        "id": "mobile_site",
+        "enabled": true,
+        "path": "mobile-site-rules.json"
+      }
     ]
   },
   "action": {
